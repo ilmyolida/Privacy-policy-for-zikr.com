@@ -20,4 +20,5 @@ AdMob may use anonymous advertising IDs for ad delivery. However, no personal re
 5. Disclosure and Consent
 By using this app and granting the requested permissions, you consent to the local processing of your data as described in this policy. We provide prominent disclosures within the app before any sensitive permission is requested.
 6. Contact Information
-If you have any questions, please contact us at:
+If you have any questions, please contact us at: ilmyolida77@gmail.com
+
